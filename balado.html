@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Original</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="balado.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h1>KeripikUsusAyam</h1>
+  <!-- ICON -->
+  <div class="cart-icon" onclick="toggleCart()">
+    🛒 <span id="count">0</span>
+  </div>
+</nav>
+
+<!-- ===================== -->
+<!-- DETAIL PRODUK -->
+<!-- ===================== -->
+<div class="container">
+
+  <div class="card">
+
+    <img src="download17.jpg">
+
+    <h2>Keripik Usus Balado</h2>
+
+    <p class="desc">
+      Pedas manis yang menggoda di setiap gigitan!
+    </p>
+
+    <p class="harga">Rp 50.000 / 1kg</p>
+
+    <!-- HANYA 1 BUTTON -->
+    <button onclick="tambahKeranjang('Balado',55000)">
+      + Tambahkan ke Keranjang
+    </button>
+
+  </div>
+
+</div>
+
+<!-- ===================== -->
+<!-- KERANJANG (DI LUAR) -->
+<!-- ===================== -->
+<div class="cart" id="cart">
+
+  <h3>Keranjang</h3>
+
+   <!-- TOMBOL KEMBALI -->
+  <button onclick="toggleCart()" class="btn-kembali">
+    ← Kembali
+  </button>
+
+  <div id="items"></div>
+
+  <h4>Total: Rp <span id="total">0</span></h4>
+
+  <input type="text" id="nama" placeholder="Nama lengkap">
+  <input type="text" id="alamat" placeholder="Alamat lengkap">
+
+  <button onclick="checkout()">Pesan via WhatsApp</button>
+
+</div>
+
+<!-- JS -->
+<script src="cart.js"></script>
+
+</body>
+</html>

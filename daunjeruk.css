@@ -1,0 +1,103 @@
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#f5f5f5;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  padding:15px 25px;
+  background:linear-gradient(45deg,#ff7a18,#ffb347);
+  color:white;
+}
+
+/* TENGAH */
+.container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:80vh;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  width:320px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.desc{
+  color:#555;
+  font-size:14px;
+}
+
+.harga{
+  color:red;
+  font-weight:bold;
+}
+
+/* BUTTON */
+button{
+  background:orange;
+  color:white;
+  border:none;
+  padding:12px;
+  border-radius:8px;
+  width:100%;
+  margin-top:10px;
+}
+
+/* CART */
+.cart{
+  position:fixed;
+  right:-350px;
+  top:0;
+  width:300px;
+  height:100%;
+  background:white;
+  padding:20px;
+  transition:0.3s;
+}
+
+.cart.active{
+  right:0;
+}
+
+.item{
+  display:flex;
+  justify-content:space-between;
+  margin:10px 0;
+}
+
+.qty button{
+  padding:3px 8px;
+}
+
+.btn-kembali{
+  background:#ff7c25;
+  color:black;
+  margin-bottom:10px;
+}
+
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .container{
+    height:auto;
+    padding:20px;
+  }
+
+  .cart{
+    width:85%;
+  }
+}

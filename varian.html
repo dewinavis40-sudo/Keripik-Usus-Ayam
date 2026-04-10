@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keripik Usus</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="varian.css">
+</head>
+<div class="cart" id="cart">
+
+  <h3>Keranjang</h3>
+
+  <!-- tombol kembali -->
+  <button onclick="toggleCart()" class="btn-kembali">
+    ← Kembali
+  </button>
+
+  <!-- isi produk -->
+  <div id="items"></div>
+
+  <!-- total -->
+  <h4>Total: Rp <span id="total">0</span></h4>
+
+  <!-- input -->
+  <input type="text" id="nama" placeholder="Nama lengkap">
+  <input type="text" id="alamat" placeholder="Alamat lengkap">
+
+  <!-- checkout -->
+  <button onclick="checkout()">Pesan via WhatsApp</button>
+
+</div>
+<body>
+
+ <!-- NAVBAR -->
+<nav>
+  <div class="logo"> KeripikUsusAyam</div>
+
+  <ul class="menu">
+    <li><a href="beranda.html">Beranda</a></li>
+    <li><a href="varian.html">Varian</a></li>
+    <li><a href="lokasi.html">Kontak</a></li>
+    <li><a href="tentangkami.html">Tentang Kami</a></li>
+     <!-- ICON -->
+  <div class="cart-icon" onclick="toggleCart()">
+    🛒 <span id="count">0</span>
+  </div>
+  </ul>
+
+ 
+</nav>
+
+
+<div class="wrapper">
+
+<section class="produk">
+
+  <div class="card">
+    <a href="original.html">
+      <img src="original.jpg">
+    </a>
+    <h3>Original</h3>
+    <p>Keripik usus original dengan rasa gurih khas, tekstur renyah,
+      dan dibuat dari bahan pilihan berkualitas. Cocok untuk camilan santai
+      maupun teman makan sehari-hari.</p>
+  </div>
+
+  <div class="card">
+    <a href="balado.html">
+      <img src="download17.jpg">
+    </a>
+    <h3>Balado</h3>
+    <p>Keripik usus varian balado hadir dengan perpaduan rasa manis dan pedas yang khas. Bumbu balado meresap sempurna ke dalam setiap potongan usus, menciptakan sensasi gurih yang menggugah selera. Cocok untuk kamu yang suka camilan dengan rasa kaya dan sedikit pedas..</p>
+  </div>
+
+  <div class="card">
+    <a href="superpedas.html">
+      <img src="download15.jpg">
+    </a>
+    <h3>Super Pedas</h3>
+    <p>Bagi pecinta pedas, varian super pedas wajib dicoba! Dengan tingkat kepedasan yang lebih kuat, keripik usus ini memberikan sensasi panas yang menantang namun tetap nikmat. Rasa gurihnya tetap terasa di balik pedasnya yang menggigit.</p>
+  </div>
+
+  <div class="card">
+    <a href="daun jeruk.html">
+      <img src="dwonload14.png">
+    </a>
+    <h3>Daun Jeruk</h3>
+    <p>Varian daun jeruk menawarkan cita rasa segar dengan aroma khas yang harum. Dipadukan dengan kerenyahan keripik usus, menghasilkan rasa gurih yang ringan dan tidak membosankan. Pilihan tepat untuk kamu yang ingin menikmati camilan dengan sensasi berbeda dan lebih fresh.</p>
+  </div>
+</section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- MAP KECIL -->
+    <div class="map">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d989.8411018698783!2d109.86123566188022!3d-7.083685187042933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e701300386759c9%3A0x9fbd6fb51c146ccc!2sNAYLLA%20FARM.%20PEMBENIHAN%20IKAN%20LELE!5e0!3m2!1sen!2sid!4v1775703548973!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">"
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <!-- ALAMAT -->
+    <div>
+      <h3>Alamat</h3>
+      <p>Jl. Pagilaran Km.15 <br>Reban,Jawa Tengah</p>
+    </div>
+
+    <!-- MENU -->
+    <div>
+      <h3>Menu</h3>
+      <a href="beranda.html">Beranda</a>
+      <a href="varian.html">Varian</a>
+      <a href="lokasi.html">Kontak</a>
+      <a href="tentangkami.html">Tentang</a>
+    </div>
+
+    <!-- SOSIAL MEDIA -->
+<div class="sosial">
+  <h3>Sosial Media</h3>
+
+  <a href="https://instagram.com/dianayuu__" target="_blank">
+    📸 Instagram
+  </a>
+
+  <a href="https://facebook.com/Aulia fitri" target="_blank">
+    👍 Facebook
+  </a>
+
+  <a href="https://wa.me/6282328659033" target="_blank">
+    💬 WhatsApp
+  </a>
+</div>
+
+  </div>
+
+  <p class="copy">© 2026 Keripik Usus Crispy</p>
+</footer>
+<script src="cart.js"></script>
+
+
+</body>
+</html>

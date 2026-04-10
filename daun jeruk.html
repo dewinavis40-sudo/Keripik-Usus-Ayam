@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Original</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="daunjeruk.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h1>KeripikUsus</h1>
+  <!-- ICON -->
+  <div class="cart-icon" onclick="toggleCart()">
+    🛒 <span id="count">0</span>
+  </div>
+</nav>
+
+<!-- ===================== -->
+<!-- DETAIL PRODUK -->
+<!-- ===================== -->
+<div class="container">
+
+  <div class="card">
+
+    <img src="dwonload14.png">
+
+    <h2>Keripik Usus Daun Jeruk</h2>
+
+    <p class="desc">
+      Aroma segar dengan rasa gurih yang khas!
+    </p>
+
+    <p class="harga">Rp 50.000 / 1kg</p>
+
+    <!-- HANYA 1 BUTTON -->
+    <button onclick="tambahKeranjang('Daun Jeruk',55000)">
+      + Tambahkan ke Keranjang
+    </button>
+
+  </div>
+
+</div>
+
+<!-- ===================== -->
+<!-- KERANJANG (DI LUAR) -->
+<!-- ===================== -->
+<div class="cart" id="cart">
+
+  <h3>Keranjang</h3>
+
+  <!-- TOMBOL KEMBALI -->
+  <button onclick="toggleCart()" class="btn-kembali">
+    ← Kembali
+  </button>
+
+  <div id="items"></div>
+
+  <h4>Total: Rp <span id="total">0</span></h4>
+
+  <input type="text" id="nama" placeholder="Nama lengkap">
+  <input type="text" id="alamat" placeholder="Alamat lengkap">
+
+  <button onclick="checkout()">Pesan via WhatsApp</button>
+
+</div>
+
+<!-- JS -->
+<script src="cart.js"></script>
+
+</body>
+</html>

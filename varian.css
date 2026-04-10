@@ -1,0 +1,177 @@
+/* RESET */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 19px 40px;
+  background: orange;
+  color: white;
+}
+
+.logo {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  font-size: 20px;
+  list-style: none;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: rgb(255, 244, 244);
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+
+/* FLEX BIAR FOOTER GA NGAMBANG */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.wrapper {
+  flex: 1;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgb(231, 154, 10);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+}
+
+.navbar a {
+  color: rgb(240, 240, 240);
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+/* PRODUK */
+.produk {
+  margin-top: 100px; /* jarak dari navbar */
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: orange;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 18px;
+  color: rgb(114, 19, 19);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* FOOTER FIX */
+.footer {
+  background: #da7502;
+  color: white;
+  padding: 30px 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.map iframe {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  border: none;
+}
+
+.footer h3 {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  display: block;
+  color: #b30a10;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+.copy {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+/* BUTTON */
+button{
+  background:orange;
+  color:white;
+  border:none;
+  padding:12px;
+  border-radius:8px;
+  width:100%;
+  margin-top:10px;
+}
+
+/* CART */
+.cart{
+  position:fixed;
+  right:-350px;
+  top:0;
+  width:300px;
+  height:100%;
+  background:white;
+  padding:20px;
+  transition:0.3s;
+}
+
+.cart.active{
+  right:0;
+}
+
+.item{
+  display:flex;
+  justify-content:space-between;
+  margin:10px 0;
+}
+
+.qty button{
+  padding:3px 8px;
+}
+
+.btn-kembali{
+  background:#ff7c25;
+  color:black;
+  margin-bottom:10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+}
